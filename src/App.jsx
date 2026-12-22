@@ -35,7 +35,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>Aldino SHorabal Tasar</h1>
+      <h1>Aldino Shorabal Tasar</h1>
 
       {users.map((user) => (
         <div className="user-card" key={user.id}>
